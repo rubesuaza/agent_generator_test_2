@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Creación válida" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-02-02T17:17:13.579Z" hostname="RubenS" time="0.006">
+  <properties/>
+  <testcase name="creates_with_valid_arguments()" classname="com.example.demoagentgenerator.domain.model.DemoResultTest$ValidCreation" time="0.002"/>
+  <testcase name="allows_blank_message()" classname="com.example.demoagentgenerator.domain.model.DemoResultTest$ValidCreation" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Invariantes - id" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-02T17:17:13.562Z" hostname="RubenS" time="0.013">
+  <properties/>
+  <testcase name="rejects_null_id()" classname="com.example.demoagentgenerator.domain.model.DemoResultTest$IdInvariants" time="0.002"/>
+  <testcase name="rejects_whitespace_only_id()" classname="com.example.demoagentgenerator.domain.model.DemoResultTest$IdInvariants" time="0.004"/>
+  <testcase name="rejects_blank_id()" classname="com.example.demoagentgenerator.domain.model.DemoResultTest$IdInvariants" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

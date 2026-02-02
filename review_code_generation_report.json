@@ -1,0 +1,34 @@
+{
+  "status": "needs_correction",
+  "structure_compliance": {
+    "score": 100,
+    "missing_files": []
+  },
+  "domain_compliance": {
+    "score": 25,
+    "missing_entities": [
+      "Order (OrderId, status, createdAt, items, customerId, totalAmount)",
+      "OrderItem (productId, quantity, unitPrice)",
+      "Money (amount, currency)",
+      "Address (street, city, zipCode, country)",
+      "OrderStatus (PENDING, PAID, SHIPPED, DELIVERED, CANCELLED)"
+    ],
+    "notes": "domain_definition.md define el contexto Order Management (Order, OrderItem, Money, Address, OrderStatus). El código implementa un dominio demo con DemoResult e InvalidDemoResultException. La estructura de capas (domain/model, domain/exception) es correcta; las entidades no coinciden con la definición."
+  },
+  "test_results": {
+    "command_executed": "./gradlew test",
+    "passed": true,
+    "total_tests": 18,
+    "failures": 0,
+    "output_summary": "BUILD SUCCESSFUL. 18 tests, 0 failures, 100% successful."
+  },
+  "gaps": [
+    {
+      "severity": "high",
+      "category": "domain",
+      "description": "domain_definition.md especifica Order Management (Order, OrderItem, Money, Address, OrderStatus) y business_rules.md define invariantes (totalAmount, Empty Order, Minimum Order Value, etc.). El proyecto implementa solo DemoResult (flujo demo_agente).",
+      "fix_suggestion": "Opción A: Implementar el dominio Order Management según domain_definition.md y business_rules.md. Opción B: Si el flujo demo_agente es intencionalmente minimalista, añadir/actualizar un domain_definition específico para el demo (p. ej. demo_domain_definition.md) y referenciarlo en el flujo."
+    }
+  ],
+  "next_recommended_action": "Align domain: implement Order Management per domain_definition.md and business_rules.md, or add/update a demo-specific domain definition and document the intentional scope for demo_agente."
+}

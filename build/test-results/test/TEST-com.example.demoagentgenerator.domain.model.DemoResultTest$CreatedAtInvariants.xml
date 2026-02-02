@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Invariantes - createdAt" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-02T17:17:13.538Z" hostname="RubenS" time="0.005">
+  <properties/>
+  <testcase name="rejects_null_createdAt()" classname="com.example.demoagentgenerator.domain.model.DemoResultTest$CreatedAtInvariants" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

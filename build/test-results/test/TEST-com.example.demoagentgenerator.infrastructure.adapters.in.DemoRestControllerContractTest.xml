@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="DemoRestController - Contrato" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-02-02T17:17:17.007Z" hostname="RubenS" time="0.487">
+  <properties/>
+  <testcase name="post_demo_returns_201_and_result_body()" classname="com.example.demoagentgenerator.infrastructure.adapters.in.DemoRestControllerContractTest" time="0.45"/>
+  <testcase name="post_demo_without_body_accepts_and_returns_result()" classname="com.example.demoagentgenerator.infrastructure.adapters.in.DemoRestControllerContractTest" time="0.028"/>
+  <system-out><![CDATA[12:17:13.955 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demoagentgenerator.infrastructure.adapters.in.DemoRestControllerContractTest]: DemoRestControllerContractTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:17:14.325 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.demoagentgenerator.DemoAgentGeneratorApplication for test class com.example.demoagentgenerator.infrastructure.adapters.in.DemoRestControllerContractTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-02-02T12:17:15.062-05:00  INFO 68792 --- [demo-agent-generator] [    Test worker] e.d.i.a.i.DemoRestControllerContractTest : Starting DemoRestControllerContractTest using Java 21.0.9 with PID 68792 (started by root in /root/agent_code_generator/workspaces/demo_agente_workspace/agent_generator_test_2)
+2026-02-02T12:17:15.066-05:00  INFO 68792 --- [demo-agent-generator] [    Test worker] e.d.i.a.i.DemoRestControllerContractTest : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T12:17:16.929-05:00  INFO 68792 --- [demo-agent-generator] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-02-02T12:17:16.930-05:00  INFO 68792 --- [demo-agent-generator] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-02-02T12:17:16.937-05:00  INFO 68792 --- [demo-agent-generator] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-02-02T12:17:16.987-05:00  INFO 68792 --- [demo-agent-generator] [    Test worker] e.d.i.a.i.DemoRestControllerContractTest : Started DemoRestControllerContractTest in 2.523 seconds (process running for 7.097)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
